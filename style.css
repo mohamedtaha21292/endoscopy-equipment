@@ -226,3 +226,7 @@ button.eq-st-btn.on { box-shadow: inset 0 0 0 3px rgba(15,90,99,.55); }
 .eq-schip.on-moved { background: #dfe7f8; color: #1c3566; }
 .eq-status-row .eq-st { font-size: 11px; padding: 8px 3px; }
 .eq-status-row .eq-st b { font-size: 20px; }
+
+.eq-decom-grp { margin: 8px 0; }
+.eq-decom-grp .eq-photos { margin: 4px 0 0; }
+.eq-decom-grp .eq-photo img { height: 96px; }
