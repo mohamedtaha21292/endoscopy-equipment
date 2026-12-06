@@ -205,3 +205,16 @@ button.eq-st-btn.on { box-shadow: inset 0 0 0 3px rgba(15,90,99,.55); }
 .eq-roommenu { position: absolute; top: 38px; inset-inline-end: 6px; z-index: 31; background: #fff; border: 1px solid #e2efee; border-radius: 12px; box-shadow: 0 8px 22px rgba(12,74,82,.18); min-width: 180px; padding: 4px; display: flex; flex-direction: column; }
 .eq-roommenu-item { padding: 9px 12px; border-radius: 9px; font-size: 14px; font-weight: 600; color: #0f5a63; text-align: start; cursor: pointer; }
 .eq-roommenu-item:hover { background: #eef5f4; }
+
+/* --- handover (تسليم لقسم تاني) + toast --- */
+.eq-toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 16px); background: #0c4a52; color: #fff; padding: 12px 18px; border-radius: 14px; font-size: 14px; font-weight: 700; opacity: 0; pointer-events: none; transition: .2s ease; z-index: 9999; max-width: 90vw; text-align: center; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.eq-toast.show { opacity: 1; transform: translate(-50%, 0); }
+.eq-hand-row { display: flex; margin-top: 8px; }
+.eq-st-hand { flex-direction: row; gap: 8px; justify-content: center; align-items: center; background: #e3edf7; color: #16385c; border-radius: 12px; padding: 10px 12px; font-size: 13px; font-weight: 800; width: 100%; }
+.eq-st-hand b { font-size: 18px; }
+.eq-st-hand.on { box-shadow: inset 0 0 0 3px rgba(15,90,99,.55); }
+.eq-hvnote { width: 100%; box-sizing: border-box; border: 1px solid #cfe3e1; border-radius: 12px; padding: 10px; font: inherit; font-size: 14px; background: #fff; color: #0c4a52; resize: vertical; }
+.eq-ihand { display: block; font-size: 12px; color: #16385c; font-weight: 800; background: #e3edf7; border-radius: 8px; padding: 2px 6px; margin-top: 4px; width: fit-content; }
+.eq-hvlist { margin-top: 10px; }
+.eq-hvrow { display: flex; align-items: center; gap: 8px; border-top: 1px solid #eef5f4; padding: 8px 0; }
+.eq-hvrow .eq-irow-main { flex: 1; text-align: right; background: none; border: 0; font: inherit; color: inherit; padding: 0; }
