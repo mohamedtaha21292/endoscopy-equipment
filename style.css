@@ -218,3 +218,11 @@ button.eq-st-btn.on { box-shadow: inset 0 0 0 3px rgba(15,90,99,.55); }
 .eq-hvlist { margin-top: 10px; }
 .eq-hvrow { display: flex; align-items: center; gap: 8px; border-top: 1px solid #eef5f4; padding: 8px 0; }
 .eq-hvrow .eq-irow-main { flex: 1; text-align: right; background: none; border: 0; font: inherit; color: inherit; padding: 0; }
+
+/* --- fifth status: moved to another department --- */
+.eq-st.st-moved { background: #dfe7f8; color: #1c3566; }
+.eq-uchip.on-moved { background: #dfe7f8; color: #1c3566; border-color: #b9c8ea; }
+.eq-umark.on-moved { background: #dfe7f8; color: #1c3566; }
+.eq-schip.on-moved { background: #dfe7f8; color: #1c3566; }
+.eq-status-row .eq-st { font-size: 11px; padding: 8px 3px; }
+.eq-status-row .eq-st b { font-size: 20px; }
