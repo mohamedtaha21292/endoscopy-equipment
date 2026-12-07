@@ -232,3 +232,21 @@ button.eq-st-btn.on { box-shadow: inset 0 0 0 3px rgba(15,90,99,.55); }
 .eq-decom-grp .eq-photo img { height: 96px; }
 .eq-rcrow { display: flex; align-items: center; gap: 6px; }
 .eq-rcqty { min-width: 24px; text-align: center; font-size: 17px; color: #123c42; }
+
+/* status chips: cleaner, one coherent palette */
+.eq-status-card { padding: 14px 14px 12px; }
+.eq-status-title { margin-bottom: 10px; }
+.eq-status-row { gap: 6px; }
+.eq-status-row .eq-st { background: #fff; border: 1px solid #e6efee; border-top: 3px solid #d7e5e4; border-radius: 12px; box-shadow: 0 1px 3px rgba(12,74,82,.06); padding: 7px 2px 6px; min-height: 62px; justify-content: center; gap: 2px; font-size: 11px; font-weight: 700; line-height: 1.25; }
+.eq-status-row .eq-st b { font-size: 19px; font-weight: 800; line-height: 1.1; color: #0f3b41; }
+.eq-status-row .eq-st-ico { gap: 3px; justify-content: center; text-align: center; }
+.eq-status-row .eq-st-ico svg { width: 13px; height: 13px; }
+.eq-st.st-ok { border-top-color: #16a34a; color: #14663a; }
+.eq-st.st-down { border-top-color: #dc2626; color: #9b1c1c; }
+.eq-st.st-maint { border-top-color: #d97706; color: #8a5a00; }
+.eq-st.st-decom { border-top-color: #7c3aed; color: #5b21b6; }
+.eq-st.st-moved { border-top-color: #0e7490; color: #0b5563; }
+.eq-st-btn.on { box-shadow: 0 0 0 2px #0f5a63, 0 1px 3px rgba(12,74,82,.10); }
+
+.eq-status-row .eq-st { font-size: 11.5px; }
+.eq-status-row .eq-st-ico { line-height: 1.2; }
