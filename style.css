@@ -269,3 +269,13 @@ button.eq-st-btn.on { box-shadow: inset 0 0 0 3px rgba(15,90,99,.55); }
 .eq-close-edit { margin-inline-start: auto; align-self: flex-start; }
 .eq-close-chip.off { background: #f6f8f8; border-style: dashed; border-color: #cfdedd; color: #6b7c7e; }
 .eq-close-chip.off .eq-close-mark { background: #e6eeee; color: #4a6569; }
+
+/* filled status chips: soft tint, dark text */
+.eq-status-row .eq-st { border: 1px solid #e6efee; border-top-width: 1px; }
+.eq-st.st-ok { background: #dff2e3; border-color: #bfe3c7; color: #14532d; }
+.eq-st.st-down { background: #fbdfdc; border-color: #f2c0ba; color: #7f1d1d; }
+.eq-st.st-maint { background: #fdeccb; border-color: #f0d59a; color: #6b4400; }
+.eq-st.st-decom { background: #e9defb; border-color: #d3bdf3; color: #4c1d95; }
+.eq-st.st-moved { background: #d8ecf2; border-color: #b8dbe4; color: #0b4f5c; }
+.eq-st.st-receipt { background: #d7ecec; border-color: #b3d8d8; color: #0f4c55; }
+.eq-status-row .eq-st b { color: inherit; }
