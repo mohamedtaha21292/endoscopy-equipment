@@ -261,3 +261,11 @@ button.eq-st-btn.on { box-shadow: inset 0 0 0 3px rgba(15,90,99,.55); }
 .eq-close-mark { flex: 0 0 20px; width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; background: #fbe3c0; color: #9a3412; }
 .eq-close-chip.on .eq-close-mark { background: #cdebd8; color: #14663a; }
 .eq-close-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* receipt chip under the five status chips */
+.eq-status-row-2 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 6px; }
+.eq-status-row-2 .eq-st { flex: none; width: 100%; }
+.eq-st.st-receipt { border-top-color: #0f5a63; color: #0f5a63; }
+.eq-close-edit { margin-inline-start: auto; align-self: flex-start; }
+.eq-close-chip.off { background: #f6f8f8; border-style: dashed; border-color: #cfdedd; color: #6b7c7e; }
+.eq-close-chip.off .eq-close-mark { background: #e6eeee; color: #4a6569; }
